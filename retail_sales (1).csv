@@ -1,0 +1,401 @@
+Date,Product,Category,Price,Quantity Sold,Total Sales
+2025-02-22,Laptop,Computing,46125.48,9.0,415129.32
+2025-09-16,Laptop,Computing,71572.16,,
+2025-05-23,Laptop,Computing,70256.03,18.0,1264608.54
+2025-03-21,Laptop,Computing,79146.33,6.0,474877.98
+2025-07-03,Mobile,Mobile Devices,57946.23,11.0,637408.53
+2025-07-13,Tablet,Computing,40337.86,2.0,80675.72
+2025-04-09,Laptop,Computing,69841.83,20.0,1396836.6
+2025-04-30,Laptop,Computing,47062.1,8.0,376496.8
+2025-07-09,Laptop,Computing,62105.68,15.0,931585.2
+2025-02-06,Tablet,Computing,25751.76,9.0,231765.84
+2025-11-24,Mobile,Mobile Devices,37638.71,8.0,301109.68
+2025-06-11,Mobile,Mobile Devices,44861.48,2.0,89722.96
+2025-06-11,Blender,Kitchen Appliances,1815.8,7.0,12710.6
+2025-03-15,Mobile,Mobile Devices,43461.06,13.0,564993.78
+2025-08-08,Tablet,Computing,23166.32,18.0,416993.76
+2025-01-25,Blender,Kitchen Appliances,2032.59,5.0,10162.95
+2025-02-02,Laptop,Computing,51877.86,6.0,311267.16
+2025-01-06,Blender,Kitchen Appliances,2077.72,15.0,31165.8
+2025-06-24,Laptop,Computing,75676.97,18.0,1362185.46
+2025-05-15,Laptop,Computing,58207.51,6.0,349245.06
+2025-11-24,Mobile,Mobile Devices,36368.72,4.0,145474.88
+2025-09-29,Mobile,Mobile Devices,19336.28,6.0,116017.68
+2025-06-07,Laptop,Computing,71952.51,,
+2025-09-06,Mobile,Mobile Devices,14780.41,19.0,280827.79
+2025-09-01,Laptop,Computing,89009.3,18.0,1602167.4
+2025-10-04,Mobile,Mobile Devices,24722.72,20.0,494454.4
+2025-08-13,Mobile,Mobile Devices,46221.55,13.0,600880.15
+2025-10-11,Blender,Kitchen Appliances,1478.31,8.0,11826.48
+2025-04-28,Mobile,Mobile Devices,40245.13,1.0,40245.13
+2025-12-09,Laptop,Computing,85743.9,11.0,943182.9
+2025-10-23,Blender,Kitchen Appliances,1692.74,5.0,8463.7
+2025-02-19,Blender,Kitchen Appliances,1758.89,16.0,28142.24
+2025-12-11,Blender,Kitchen Appliances,2014.88,14.0,28208.32
+2025-04-09,Laptop,Computing,47727.57,11.0,525003.27
+2025-05-08,Mobile,Mobile Devices,37741.72,5.0,188708.6
+2025-10-04,Laptop,Computing,64940.88,18.0,1168935.84
+2025-04-20,Laptop,Computing,88604.83,8.0,708838.64
+2025-05-16,Blender,Kitchen Appliances,3275.62,6.0,19653.72
+2025-04-08,Blender,Kitchen Appliances,1856.07,18.0,33409.26
+2025-06-10,Tablet,Computing,26054.93,2.0,52109.86
+2025-03-22,Laptop,Computing,47256.41,16.0,756102.56
+2025-02-04,Laptop,Computing,88235.05,3.0,264705.15
+2025-11-14,Mobile,Mobile Devices,31381.23,19.0,596243.37
+2025-05-14,Laptop,Computing,63865.12,19.0,1213437.28
+2025-12-10,Mobile,Mobile Devices,44146.85,11.0,485615.35
+2025-10-16,Tablet,Computing,34917.31,,
+2025-06-28,Laptop,Computing,48296.73,7.0,338077.11
+2025-10-06,Laptop,Computing,84567.16,12.0,1014805.92
+2025-06-03,Tablet,Computing,40632.08,,
+2025-10-11,Laptop,Computing,87251.85,5.0,436259.25
+2025-12-18,Mobile,Mobile Devices,25072.71,20.0,501454.2
+2025-02-17,Tablet,Computing,36700.14,9.0,330301.26
+2025-11-23,Blender,Kitchen Appliances,3107.5,,
+2025-01-05,Tablet,Computing,23978.53,15.0,359677.95
+2025-10-26,Laptop,Computing,48385.97,5.0,241929.85
+2025-01-21,Mobile,Mobile Devices,32629.76,2.0,65259.52
+2025-10-14,Tablet,Computing,25772.83,8.0,206182.64
+2025-03-25,Blender,Kitchen Appliances,3439.83,5.0,17199.15
+2025-07-30,Mobile,Mobile Devices,54307.98,1.0,54307.98
+2025-08-29,Mobile,Mobile Devices,24806.67,4.0,99226.68
+2025-04-27,Mobile,Mobile Devices,21579.5,15.0,323692.5
+2025-02-05,Mobile,Mobile Devices,13135.89,7.0,91951.23
+2025-10-02,Tablet,Computing,30992.41,17.0,526870.97
+2025-10-25,Tablet,Computing,52751.77,4.0,211007.08
+2025-06-10,Tablet,Computing,19415.52,20.0,388310.4
+2025-04-08,Blender,Kitchen Appliances,2594.28,17.0,44102.76
+2025-10-03,Tablet,Computing,19642.3,,
+2025-11-16,Mobile,Mobile Devices,29482.63,3.0,88447.89
+2025-06-08,Tablet,Computing,42545.34,4.0,170181.36
+2025-12-07,Blender,Kitchen Appliances,1950.22,10.0,19502.2
+2025-10-08,Blender,Kitchen Appliances,2757.83,6.0,16546.98
+2025-12-02,Laptop,Computing,58674.37,7.0,410720.59
+2025-03-28,Tablet,Computing,35204.56,15.0,528068.4
+2025-05-01,Laptop,Computing,57770.39,20.0,1155407.8
+2025-09-01,Tablet,Computing,26311.7,7.0,184181.9
+2025-09-11,Laptop,Computing,65493.73,19.0,1244380.87
+2025-02-24,Blender,Kitchen Appliances,1761.16,1.0,1761.16
+2025-03-04,Blender,Kitchen Appliances,1703.33,17.0,28956.61
+2025-11-01,Blender,Kitchen Appliances,1506.68,15.0,22600.2
+2025-09-16,Tablet,Computing,53151.47,15.0,797272.05
+2025-09-01,Blender,Kitchen Appliances,3110.31,18.0,55985.58
+2025-09-24,Blender,Kitchen Appliances,1796.14,8.0,14369.12
+2025-05-01,Blender,Kitchen Appliances,2641.52,9.0,23773.68
+2025-07-16,Tablet,Computing,30426.36,18.0,547674.48
+2025-08-27,Mobile,Mobile Devices,45908.12,3.0,137724.36
+2025-12-23,Blender,Kitchen Appliances,1343.21,14.0,18804.94
+2025-06-30,Laptop,Computing,,19.0,
+2025-11-05,Tablet,Computing,45878.58,14.0,642300.12
+2025-06-22,Mobile,Mobile Devices,35435.01,9.0,318915.09
+2025-10-01,Blender,Kitchen Appliances,2865.62,15.0,42984.3
+2025-11-26,Laptop,Computing,85811.8,19.0,1630424.2
+2025-06-17,Blender,Kitchen Appliances,1512.11,15.0,22681.65
+2025-08-04,Mobile,Mobile Devices,33825.57,11.0,372081.27
+2025-06-29,Tablet,Computing,48891.7,,
+2025-04-13,Mobile,Mobile Devices,43206.92,2.0,86413.84
+2025-10-16,Laptop,Computing,72960.1,8.0,583680.8
+2025-11-07,Mobile,Mobile Devices,34321.63,9.0,308894.67
+2025-01-14,Laptop,Computing,80000.63,6.0,480003.78
+2025-02-08,Tablet,Computing,39304.48,13.0,510958.24
+2025-03-03,Mobile,Mobile Devices,16891.26,10.0,168912.6
+2025-11-28,Laptop,Computing,60624.17,14.0,848738.38
+2025-07-05,Tablet,Computing,18468.13,14.0,258553.82
+2025-11-30,Blender,Kitchen Appliances,2826.81,14.0,39575.34
+2025-10-31,Tablet,Computing,40788.76,18.0,734197.68
+2025-08-19,Tablet,Computing,29925.27,8.0,239402.16
+2025-01-15,Mobile,Mobile Devices,48022.86,19.0,912434.34
+2025-05-13,Blender,Kitchen Appliances,3157.19,6.0,18943.14
+2025-01-06,Tablet,Computing,28347.36,20.0,566947.2
+2025-12-20,Mobile,Mobile Devices,16109.42,14.0,225531.88
+2025-05-31,Blender,Kitchen Appliances,,16.0,
+2025-08-31,Mobile,Mobile Devices,31411.25,8.0,251290.0
+2025-05-19,Tablet,Computing,33743.64,18.0,607385.52
+2025-10-02,Tablet,Computing,27301.94,4.0,109207.76
+2025-09-26,Mobile,Mobile Devices,21193.97,16.0,339103.52
+2025-06-04,Tablet,Computing,54278.89,7.0,379952.23
+2025-10-11,Laptop,Computing,76860.83,5.0,384304.15
+2025-02-22,Tablet,Computing,43804.44,5.0,219022.2
+2025-01-27,Laptop,Computing,70832.89,16.0,1133326.24
+2025-09-09,Tablet,Computing,52819.35,16.0,845109.6
+2025-06-05,Laptop,Computing,70965.95,2.0,141931.9
+2025-11-02,Laptop,Computing,89726.32,4.0,358905.28
+2025-10-29,Mobile,Mobile Devices,49233.29,13.0,640032.77
+2025-02-20,Blender,Kitchen Appliances,1902.37,20.0,38047.4
+2025-03-30,Mobile,Mobile Devices,42024.72,9.0,378222.48
+2025-05-30,Laptop,Computing,52043.97,14.0,728615.58
+2025-12-18,Laptop,Computing,55416.43,10.0,554164.3
+2025-08-06,Mobile,Mobile Devices,56347.73,19.0,1070606.87
+2025-02-06,Laptop,Computing,69505.31,5.0,347526.55
+2025-05-28,Laptop,Computing,52466.53,10.0,524665.3
+2025-09-14,Blender,Kitchen Appliances,1486.01,10.0,14860.1
+2025-06-15,Blender,Kitchen Appliances,2206.85,20.0,44137.0
+2025-10-22,Tablet,Computing,18957.0,8.0,151656.0
+2025-03-31,Laptop,Computing,89980.76,9.0,809826.84
+2025-10-27,Blender,Kitchen Appliances,2393.62,15.0,35904.3
+2025-07-29,Blender,Kitchen Appliances,2660.0,16.0,42560.0
+2025-12-22,Tablet,Computing,29879.16,4.0,119516.64
+2025-08-21,Blender,Kitchen Appliances,1862.9,13.0,24217.7
+2025-09-21,Laptop,Computing,59153.27,11.0,650685.97
+2025-09-23,Laptop,Computing,74594.72,18.0,1342704.96
+2025-04-15,Tablet,Computing,41037.45,16.0,656599.2
+2025-03-04,Tablet,Computing,38321.13,10.0,383211.3
+2025-06-09,Laptop,Computing,88791.61,20.0,1775832.2
+2025-02-28,Laptop,Computing,69851.31,3.0,209553.93
+2025-09-18,Blender,Kitchen Appliances,3378.24,5.0,16891.2
+2025-10-10,Tablet,Computing,33373.14,16.0,533970.24
+2025-02-05,Mobile,Mobile Devices,30412.13,20.0,608242.6
+2025-05-17,Tablet,Computing,46588.98,14.0,652245.72
+2025-12-04,Laptop,Computing,57727.75,10.0,577277.5
+2025-10-10,Blender,Kitchen Appliances,3190.1,15.0,47851.5
+2025-05-03,Blender,Kitchen Appliances,2247.29,11.0,24720.19
+2025-12-28,Blender,Kitchen Appliances,1737.19,14.0,24320.66
+2025-09-15,Blender,Kitchen Appliances,2087.98,5.0,10439.9
+2025-01-08,Tablet,Computing,50178.91,15.0,752683.65
+2025-05-16,Mobile,Mobile Devices,31678.97,5.0,158394.85
+2025-12-12,Tablet,Computing,41060.6,13.0,533787.8
+2025-02-05,Blender,Kitchen Appliances,3394.52,16.0,54312.32
+2025-08-11,Mobile,Mobile Devices,42295.73,10.0,422957.3
+2025-01-15,Laptop,Computing,79216.64,4.0,316866.56
+2025-03-16,Laptop,Computing,59596.86,2.0,119193.72
+2025-03-31,Mobile,Mobile Devices,37495.98,19.0,712423.62
+2025-10-26,Laptop,Computing,72427.13,13.0,941552.69
+2025-08-27,Mobile,Mobile Devices,23145.05,9.0,208305.45
+2025-10-28,Tablet,Computing,43071.6,6.0,258429.6
+2025-06-04,Tablet,Computing,41640.73,14.0,582970.22
+2025-07-03,Mobile,Mobile Devices,59969.93,16.0,959518.88
+2025-07-22,Tablet,Computing,54729.61,,
+2025-05-27,Tablet,Computing,18299.62,2.0,36599.24
+2025-05-09,Mobile,Mobile Devices,41139.12,12.0,493669.44
+2025-10-24,Mobile,Mobile Devices,42155.91,2.0,84311.82
+2025-08-01,Tablet,Computing,45097.31,3.0,135291.93
+2025-09-14,Mobile,Mobile Devices,21638.15,18.0,389486.7
+2025-06-01,Tablet,Computing,48727.49,9.0,438547.41
+2025-04-26,Tablet,Computing,47756.6,15.0,716349.0
+2025-01-08,Blender,Kitchen Appliances,3424.72,18.0,61644.96
+2025-05-15,Tablet,Computing,37853.18,15.0,567797.7
+2025-01-13,Blender,Kitchen Appliances,3091.56,12.0,37098.72
+2025-08-26,Tablet,Computing,51864.47,8.0,414915.76
+2025-06-05,Tablet,Computing,42021.86,4.0,168087.44
+2025-08-21,Blender,Kitchen Appliances,1467.08,8.0,11736.64
+2025-03-21,Tablet,Computing,42807.99,18.0,770543.82
+2025-05-24,Blender,Kitchen Appliances,2706.32,16.0,43301.12
+2025-07-05,Laptop,Computing,76062.63,7.0,532438.41
+2025-07-03,Laptop,Computing,89141.75,12.0,1069701.0
+2025-08-21,Laptop,Computing,62916.28,7.0,440413.96
+2025-06-20,Laptop,Computing,74824.59,20.0,1496491.8
+2025-10-11,Mobile,Mobile Devices,59463.4,19.0,1129804.6
+2025-11-02,Mobile,Mobile Devices,40146.39,8.0,321171.12
+2025-03-31,Laptop,Computing,57477.37,5.0,287386.85
+2025-05-02,Laptop,Computing,74747.59,1.0,74747.59
+2025-09-27,Tablet,Computing,18583.9,9.0,167255.1
+2025-10-31,Laptop,Computing,78554.94,16.0,1256879.04
+2025-12-04,Laptop,Computing,65340.24,8.0,522721.92
+2025-07-25,Tablet,Computing,34947.57,1.0,34947.57
+2025-02-11,Blender,Kitchen Appliances,2778.02,16.0,44448.32
+2025-10-27,Tablet,Computing,40507.0,3.0,121521.0
+2025-11-06,Tablet,Computing,32093.46,20.0,641869.2
+2025-10-10,Blender,Kitchen Appliances,1428.11,4.0,5712.44
+2025-07-24,Mobile,Mobile Devices,32643.36,8.0,261146.88
+2025-07-11,Blender,Kitchen Appliances,2878.11,11.0,31659.21
+2025-02-17,Mobile,Mobile Devices,44967.41,16.0,719478.56
+2025-10-28,Blender,Kitchen Appliances,1422.1,12.0,17065.2
+2025-08-05,Tablet,Computing,42790.49,14.0,599066.86
+2025-09-17,Laptop,Computing,88577.94,20.0,1771558.8
+2025-10-12,Mobile,Mobile Devices,19427.05,16.0,310832.8
+2025-10-15,Tablet,Computing,22250.76,9.0,200256.84
+2025-06-08,Laptop,Computing,72404.77,,
+2025-07-25,Tablet,Computing,30987.87,6.0,185927.22
+2025-07-12,Laptop,Computing,51384.36,1.0,51384.36
+2025-10-18,Blender,Kitchen Appliances,2243.39,6.0,13460.34
+2025-12-12,Laptop,Computing,84750.4,5.0,423752.0
+2025-05-20,Laptop,Computing,57244.63,14.0,801424.82
+2025-12-14,Mobile,Mobile Devices,48237.27,4.0,192949.08
+2025-11-03,Blender,Kitchen Appliances,2411.95,10.0,24119.5
+2025-05-11,Laptop,Computing,45345.92,10.0,453459.2
+2025-03-08,Tablet,Computing,30140.53,1.0,30140.53
+2025-07-01,Blender,Kitchen Appliances,2424.94,8.0,19399.52
+2025-02-09,Laptop,Computing,62868.2,2.0,125736.4
+2025-05-29,Tablet,Computing,39303.09,19.0,746758.71
+2025-08-24,Laptop,Computing,63226.45,11.0,695490.95
+2025-09-26,Tablet,Computing,21260.81,4.0,85043.24
+2025-03-28,Laptop,Computing,62809.5,10.0,628095.0
+2025-06-28,Laptop,Computing,67971.75,4.0,271887.0
+2025-04-12,Tablet,Computing,44913.03,5.0,224565.15
+2025-09-10,Mobile,Mobile Devices,40915.15,3.0,122745.45
+2025-10-17,Blender,Kitchen Appliances,2935.23,19.0,55769.37
+2025-08-15,Tablet,Computing,49977.13,11.0,549748.43
+2025-06-08,Tablet,Computing,47464.2,19.0,901819.8
+2025-11-27,Blender,Kitchen Appliances,2239.4,2.0,4478.8
+2025-01-22,Laptop,Computing,72675.38,17.0,1235481.46
+2025-09-01,Blender,Kitchen Appliances,3290.81,19.0,62525.39
+2025-06-25,Mobile,Mobile Devices,57970.67,15.0,869560.05
+2025-08-13,Laptop,Computing,67704.71,6.0,406228.26
+2025-12-14,Mobile,Mobile Devices,29467.1,10.0,294671.0
+2025-12-14,Laptop,Computing,80515.21,11.0,885667.31
+2025-10-26,Blender,Kitchen Appliances,1853.54,20.0,37070.8
+2025-07-20,Mobile,Mobile Devices,56003.83,10.0,560038.3
+2025-06-18,Mobile,Mobile Devices,40561.98,3.0,121685.94
+2025-09-18,Mobile,Mobile Devices,44165.59,17.0,750815.03
+2025-09-06,Tablet,Computing,18674.53,10.0,186745.3
+2025-02-21,Mobile,Mobile Devices,22874.07,5.0,114370.35
+2025-03-25,Laptop,Computing,74786.82,20.0,1495736.4
+2025-08-13,Mobile,Mobile Devices,51904.56,20.0,1038091.2
+2025-08-18,Laptop,Computing,63488.64,8.0,507909.12
+2025-04-10,Mobile,Mobile Devices,37632.54,10.0,376325.4
+2025-05-25,Tablet,Computing,43097.35,19.0,818849.65
+2025-11-06,Blender,Kitchen Appliances,2356.69,14.0,32993.66
+2025-10-11,Mobile,Mobile Devices,53904.09,2.0,107808.18
+2025-03-24,Laptop,Computing,77013.04,17.0,1309221.68
+2025-04-24,Tablet,Computing,34624.81,17.0,588621.77
+2025-07-11,Blender,Kitchen Appliances,3234.65,1.0,3234.65
+2025-02-20,Mobile,Mobile Devices,30535.97,3.0,91607.91
+2025-08-30,Tablet,Computing,47281.08,5.0,236405.4
+2025-02-10,Mobile,Mobile Devices,,16.0,
+2025-09-28,Laptop,Computing,56516.58,5.0,282582.9
+2025-05-03,Blender,Kitchen Appliances,1455.73,10.0,14557.3
+2025-09-13,Blender,Kitchen Appliances,2669.59,20.0,53391.8
+2025-08-08,Laptop,Computing,73437.97,19.0,1395321.43
+2025-12-09,Laptop,Computing,72666.43,8.0,581331.44
+2025-09-17,Laptop,Computing,68556.81,12.0,822681.72
+2025-07-11,Laptop,Computing,62570.42,16.0,1001126.72
+2025-12-03,Tablet,Computing,45650.71,12.0,547808.52
+2025-06-23,Laptop,Computing,79717.56,11.0,876893.16
+2025-04-04,Mobile,Mobile Devices,51858.42,15.0,777876.3
+2025-04-13,Mobile,Mobile Devices,15028.83,15.0,225432.45
+2025-10-06,Laptop,Computing,59201.81,10.0,592018.1
+2025-01-25,Blender,Kitchen Appliances,1782.62,7.0,12478.34
+2025-08-14,Tablet,Computing,28109.01,12.0,337308.12
+2025-09-23,Blender,Kitchen Appliances,1979.78,6.0,11878.68
+2025-04-03,Tablet,Computing,47642.48,14.0,666994.72
+2025-08-17,Tablet,Computing,29884.82,3.0,89654.46
+2025-06-30,Blender,Kitchen Appliances,1583.28,15.0,23749.2
+2025-07-06,Blender,Kitchen Appliances,1831.48,2.0,3662.96
+2025-08-13,Mobile,Mobile Devices,57733.89,5.0,288669.45
+2025-07-16,Laptop,Computing,50680.35,8.0,405442.8
+2025-02-09,Laptop,Computing,72229.27,15.0,1083439.05
+2025-02-28,Mobile,Mobile Devices,37414.07,13.0,486382.91
+2025-03-02,Laptop,Computing,78105.37,16.0,1249685.92
+2025-12-22,Tablet,Computing,46673.69,15.0,700105.35
+2025-08-16,Blender,Kitchen Appliances,1660.41,5.0,8302.05
+2025-10-09,Laptop,Computing,81473.09,11.0,896203.99
+2025-11-23,Tablet,Computing,50979.27,6.0,305875.62
+2025-03-13,Mobile,Mobile Devices,50097.43,17.0,851656.31
+2025-08-28,Mobile,Mobile Devices,49937.91,1.0,49937.91
+2025-09-03,Mobile,Mobile Devices,41373.52,3.0,124120.56
+2025-11-25,Blender,Kitchen Appliances,2969.08,19.0,56412.52
+2025-10-10,Laptop,Computing,65248.85,17.0,1109230.45
+2025-01-29,Mobile,Mobile Devices,48853.52,5.0,244267.6
+2025-12-30,Laptop,Computing,68314.6,10.0,683146.0
+2025-05-09,Mobile,Mobile Devices,28609.11,17.0,486354.87
+2025-11-11,Mobile,Mobile Devices,42482.74,18.0,764689.32
+2025-03-29,Laptop,Computing,67615.79,6.0,405694.74
+2025-02-11,Tablet,Computing,49173.61,19.0,934298.59
+2025-10-20,Laptop,Computing,87684.61,19.0,1666007.59
+2025-05-29,Blender,Kitchen Appliances,2621.65,1.0,2621.65
+2025-01-31,Tablet,Computing,35868.96,13.0,466296.48
+2025-03-15,Mobile,Mobile Devices,33101.06,16.0,529616.96
+2025-07-24,Tablet,Computing,49874.95,11.0,548624.45
+2025-08-27,Mobile,Mobile Devices,48511.92,17.0,824702.64
+2025-07-16,Laptop,Computing,57036.23,8.0,456289.84
+2025-06-10,Blender,Kitchen Appliances,1771.02,6.0,10626.12
+2025-06-07,Mobile,Mobile Devices,48629.83,16.0,778077.28
+2025-04-21,Blender,Kitchen Appliances,1253.31,13.0,16293.03
+2025-12-01,Tablet,Computing,19800.35,10.0,198003.5
+2025-05-16,Blender,Kitchen Appliances,1857.22,1.0,1857.22
+2025-10-15,Tablet,Computing,46262.7,12.0,555152.4
+2025-10-09,Mobile,Mobile Devices,29401.14,10.0,294011.4
+2025-02-19,Tablet,Computing,48536.52,20.0,970730.4
+2025-03-15,Blender,Kitchen Appliances,2058.36,11.0,22641.96
+2025-03-12,Mobile,Mobile Devices,40918.22,13.0,531936.86
+2025-09-21,Tablet,Computing,47746.74,17.0,811694.58
+2025-11-12,Mobile,Mobile Devices,27742.36,20.0,554847.2
+2025-12-29,Tablet,Computing,39967.81,17.0,679452.77
+2025-08-02,Tablet,Computing,35571.03,1.0,35571.03
+2025-12-02,Tablet,Computing,47479.93,1.0,47479.93
+2025-11-14,Mobile,Mobile Devices,46627.21,19.0,885916.99
+2025-02-26,Blender,Kitchen Appliances,1539.88,8.0,12319.04
+2025-04-15,Mobile,Mobile Devices,12908.99,11.0,141998.89
+2025-02-01,Blender,Kitchen Appliances,2354.18,20.0,47083.6
+2025-09-27,Mobile,Mobile Devices,36896.79,18.0,664142.22
+2025-10-07,Blender,Kitchen Appliances,1921.63,6.0,11529.78
+2025-05-07,Tablet,Computing,43007.14,9.0,387064.26
+2025-05-28,Tablet,Computing,38649.21,8.0,309193.68
+2025-05-21,Mobile,Mobile Devices,45131.52,16.0,722104.32
+2025-06-26,Tablet,Computing,22509.34,18.0,405168.12
+2025-08-15,Mobile,Mobile Devices,25941.73,10.0,259417.3
+2025-10-15,Tablet,Computing,45651.52,7.0,319560.64
+2025-01-26,Tablet,Computing,23079.1,20.0,461582.0
+2025-08-30,Mobile,Mobile Devices,42621.34,2.0,85242.68
+2025-03-22,Laptop,Computing,75653.64,,
+2025-05-28,Blender,Kitchen Appliances,2701.65,16.0,43226.4
+2025-10-21,Tablet,Computing,28560.37,2.0,57120.74
+2025-04-01,Mobile,Mobile Devices,37687.31,2.0,75374.62
+2025-05-29,Laptop,Computing,89872.73,13.0,1168345.49
+2025-06-21,Laptop,Computing,45417.02,19.0,862923.38
+2025-03-10,Tablet,Computing,34810.92,18.0,626596.56
+2025-11-28,Blender,Kitchen Appliances,1827.53,4.0,7310.12
+2025-10-18,Tablet,Computing,44588.13,1.0,44588.13
+2025-02-14,Mobile,Mobile Devices,20423.76,13.0,265508.88
+2025-05-08,Blender,Kitchen Appliances,2739.29,6.0,16435.74
+2025-06-18,Laptop,Computing,56735.34,8.0,453882.72
+2025-12-21,Tablet,Computing,39551.05,,
+2025-12-18,Mobile,Mobile Devices,14981.97,4.0,59927.88
+2025-03-10,Tablet,Computing,43540.74,10.0,435407.4
+2025-08-30,Blender,Kitchen Appliances,1552.33,20.0,31046.6
+2025-08-17,Mobile,Mobile Devices,48569.26,20.0,971385.2
+2025-09-16,Tablet,Computing,20889.8,19.0,396906.2
+2025-08-15,Mobile,Mobile Devices,39489.68,5.0,197448.4
+2025-08-17,Laptop,Computing,75613.29,19.0,1436652.51
+2025-10-14,Laptop,Computing,65404.45,17.0,1111875.65
+2025-01-02,Blender,Kitchen Appliances,2747.37,10.0,27473.7
+2025-10-05,Mobile,Mobile Devices,39758.94,2.0,79517.88
+2025-05-27,Laptop,Computing,87056.23,3.0,261168.69
+2025-11-27,Blender,Kitchen Appliances,1613.96,5.0,8069.8
+2025-07-13,Blender,Kitchen Appliances,2061.26,13.0,26796.38
+2025-03-02,Blender,Kitchen Appliances,1384.57,18.0,24922.26
+2025-04-25,Mobile,Mobile Devices,59656.65,13.0,775536.45
+2025-08-06,Laptop,Computing,79028.07,10.0,790280.7
+2025-04-07,Blender,Kitchen Appliances,3093.73,8.0,24749.84
+2025-01-09,Laptop,Computing,46449.78,14.0,650296.92
+2025-12-11,Mobile,Mobile Devices,21891.92,4.0,87567.68
+2025-04-22,Laptop,Computing,56013.04,2.0,112026.08
+2025-10-22,Laptop,Computing,51306.1,10.0,513061.0
+2025-12-05,Tablet,Computing,39366.57,11.0,433032.27
+2025-03-31,Mobile,Mobile Devices,31850.89,9.0,286658.01
+2025-12-10,Blender,Kitchen Appliances,2478.46,2.0,4956.92
+2025-06-03,Blender,Kitchen Appliances,3007.35,11.0,33080.85
+2025-06-03,Blender,Kitchen Appliances,1622.92,18.0,29212.56
+2025-10-13,Mobile,Mobile Devices,50677.26,2.0,101354.52
+2025-08-19,Mobile,Mobile Devices,30644.11,9.0,275796.99
+2025-11-06,Tablet,Computing,21421.17,7.0,149948.19
+2025-12-10,Laptop,Computing,84312.92,7.0,590190.44
+2025-04-19,Mobile,Mobile Devices,35010.92,11.0,385120.12
+2025-05-05,Mobile,Mobile Devices,58179.72,4.0,232718.88
+2025-07-14,Mobile,Mobile Devices,31038.34,8.0,248306.72
+2025-09-12,Blender,Kitchen Appliances,2427.4,12.0,29128.8
+2025-04-15,Blender,Kitchen Appliances,1426.8,16.0,22828.8
+2025-03-16,Tablet,Computing,29578.11,2.0,59156.22
+2025-03-20,Laptop,Computing,56734.83,19.0,1077961.77
+2025-10-09,Mobile,Mobile Devices,27833.53,13.0,361835.89
+2025-09-09,Tablet,Computing,27521.09,16.0,440337.44
+2025-09-08,Blender,Kitchen Appliances,1586.94,12.0,19043.28
+2025-09-26,Mobile,Mobile Devices,56011.17,18.0,1008201.06
+2025-01-04,Laptop,Computing,82758.08,3.0,248274.24
+2025-04-22,Blender,Kitchen Appliances,1516.23,8.0,12129.84
+2025-09-05,Blender,Kitchen Appliances,2058.36,20.0,41167.2
+2025-09-29,Blender,Kitchen Appliances,,18.0,
+2025-12-12,Tablet,Computing,37822.31,,
+2025-03-18,Blender,Kitchen Appliances,3054.19,6.0,18325.14
+2025-07-23,Mobile,Mobile Devices,21212.74,17.0,360616.58
+2025-12-23,Laptop,Computing,61787.32,13.0,803235.16
+2025-01-17,Mobile,Mobile Devices,26398.78,3.0,79196.34
+2025-01-05,Laptop,Computing,63237.52,13.0,822087.76
+2025-02-18,Mobile,Mobile Devices,15968.93,14.0,223565.02
+2025-02-08,Laptop,Computing,55339.49,19.0,1051450.31
+2025-06-11,Tablet,Computing,51274.53,19.0,974216.07
+2025-07-23,Laptop,Computing,88266.11,19.0,1677056.09
+2025-07-19,Laptop,Computing,58467.46,19.0,1110881.74
+2025-02-10,Tablet,Computing,32202.31,5.0,161011.55
+2025-11-06,Tablet,Computing,19986.77,14.0,279814.78
+2025-08-19,Blender,Kitchen Appliances,3428.52,,
